@@ -1,0 +1,35 @@
+# 忽略的文件
+node_modules/
+.DS_Store
+*.swp
+*.swo
+*~
+.project
+.settings
+.classpath
+*.launch
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+.cache
+*.egg-info/
+build/
+dist/
+docs/_build/
+.env
+.env.local
+.env.*.local
+
+# 编辑器相关
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
